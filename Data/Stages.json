@@ -1,0 +1,36 @@
+﻿{
+    "Problem": "The component failed final inspection.",
+    "Whys": [
+        {
+            "Step": 1,
+            "Answer": "Why? The machine cut the component 0.5mm too short."
+        },
+        {
+            "Step": 2,
+            "Answer": "Why? The machine's offset setting was incorrect."
+        },
+        {
+            "Step": 3,
+            "Answer": "Why? The operator failed to verify the setup sheet."
+        },
+        {
+            "Step": 4,
+            "Answer": "Why? The setup sheet verification step was not signed off by the supervisor."
+        },
+        {
+            "Step": 5,
+            "Answer": "Why? The supervisor was busy on the phone and delegated the sign-off."
+        }
+    ],
+    "RootCause": "Lack of supervisory control over critical setup verification steps.",
+
+    "Effect": "Scrap Rate Exceeded 10%",
+    "Categories": {
+        "Manpower": [ "Insufficient Training on New Procedure", "Fatigue during night shift" ],
+        "Machines": [ "Vibration in CNC machine 3", "Calibration overdue on press machine" ],
+        "Methods": [ "Setup procedure skips warm-up cycle" ],
+        "Materials": [ "New batch of raw material had inconsistent hardness" ],
+        "Measurement": [ "Calipers not zeroed before use" ],
+        "Environment": [ "Temperature fluctuation in testing area" ]
+    }
+}
